@@ -1,0 +1,60 @@
+{
+  "exam_slug": "upsc-cse",
+  "iteration": 3,
+  "scores": {
+    "student_value": 8,
+    "workbook_utility": 5,
+    "commercial_appeal": 10,
+    "content_completeness": 4,
+    "usability": 6,
+    "design_consistency": 25,
+    "publishability": 12,
+    "differentiation": 15
+  },
+  "overall_score": 11,
+  "gate_decision": "FAIL",
+  "gate_reason": "Manuscript body is entirely missing (0 sections). Front matter only, empty TOC, blank content placeholders, and raw blueprint JSON leaked into the published body. Fails all three gate thresholds: workbook_utility 5<85, publishability 12<90, commercial_appeal 10<80.",
+  "strengths": [
+    "Copyright page is comprehensive and legally robust (No Affiliation, No Results Guarantee, Accuracy, Trademark disclaimers all present)",
+    "Publication details page is clean and platform-appropriate for Pothi.com",
+    "Underlying blueprint concept and five differentiators describe a genuinely premium, well-differentiated product"
+  ],
+  "weaknesses": [
+    "Zero workbook sections delivered — entire 200-page body absent",
+    "Raw blueprint JSON ('Blueprint Unique Differentiators') printed verbatim in manuscript body",
+    "Table of Contents contains only a header with no entries",
+    "'What This Workbook Contains' section is completely blank",
+    "'How to Use This Workbook' references sections and pages that do not exist"
+  ],
+  "feedback_for_book_architect": [
+    "Blueprint delivered 0 planned sections — produce the complete section list before writing proceeds",
+    "Map each of the five differentiators to concrete, implemented page modules",
+    "Define explicit page budgets across 200 pages (answer-writing 60pp, current affairs 30pp, optional 20pp, essay/ethics 20pp, revision 25pp, source-commitment 10pp, trackers 25pp, matter 10pp)"
+  ],
+  "feedback_for_section_writer": [
+    "No sections were written — build every worksheet/tracker as a fillable table with clear headers and instructions once section list is provided",
+    "Implement facing-page answer-writing + self-evaluation rubric concretely (left: ruled answer space, right: scored rubric criteria)",
+    "Build current-affairs processor as a repeatable daily template (Source, Topic, GS-paper mapping, answer-ready note, revision flag)",
+    "Create dedicated Optional, Essay, and Ethics trackers as promised in differentiators"
+  ],
+  "feedback_for_manuscript_assembler": [
+    "CRITICAL: Strip all raw blueprint/metadata JSON objects before assembly — config is leaking into the published body",
+    "Auto-generate the Table of Contents from actual section headers with page numbers",
+    "Populate 'What This Workbook Contains' from the section manifest",
+    "Add a validation gate: block assembly if section_count == 0 or any JSON/'[' artifact appears in body"
+  ],
+  "critical_issues": [
+    "Entire 200-page workbook body missing (0 sections)",
+    "Raw blueprint JSON leaked into manuscript body",
+    "Empty Table of Contents",
+    "Empty 'What This Workbook Contains' list",
+    "Instructions reference nonexistent content"
+  ],
+  "priority_fixes": [
+    "Generate and write all workbook sections (architect then writer)",
+    "Remove leaked blueprint JSON from manuscript body (assembler)",
+    "Build Table of Contents from real sections with page numbers (assembler)",
+    "Populate 'What This Workbook Contains' (assembler)",
+    "Reconcile 'How to Use This Workbook' instructions with actual delivered sections"
+  ]
+}

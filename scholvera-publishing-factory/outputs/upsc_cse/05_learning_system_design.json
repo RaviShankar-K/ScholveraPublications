@@ -1,0 +1,301 @@
+{
+  "exam_slug": "upsc-cse",
+  "recommended_book_type": "UPSC Preparation Operating System — Multi-Stage Process & Answer-Writing Journal",
+  "book_type_rationale": "UPSC CSE is a process, discipline, and writing-execution challenge across a 12-18 month, three-stage marathon, not a content-recognition test. The market is saturated with content books; the genuine gap is an integrated system for planning, spaced revision, source discipline, and most critically answer-writing practice. This workbook is content-agnostic and built around the documented failure modes: late answer writing, CSAT neglect, optional switching, source hoarding, and Ethics/Essay underprep.",
+  "user_journey": "In Foundation, the aspirant locks their optional via a signed commitment page, maps the full syllabus into the Subject Tracker, declares limited sources in the One-Source Tracker, and begins 2 answers/week immediately. In Depth phase, answer writing scales with 7-dimension self-evaluation while the 4-cycle Spaced Revision Tracker prevents forgetting and weekly CSAT practice continues. In the 75-day Prelims Sprint, daily full mocks and the Error Logbook dominate, with separate CSAT readiness tracking. In the Mains Sprint, focus shifts to Essay and GS-IV Ethics logs plus weekly Mains mock analytics. In the Interview phase, the DAF question bank, mock interview log, and opinion tracker take over. Monthly reviews and motivation anchors sustain the marathon throughout.",
+  "sections": [
+    {
+      "section_number": 1,
+      "section_name": "Macro Planner & Optional Commitment",
+      "section_type": "planner",
+      "rationale": "UPSC's uniquely long 12-18 month timeline needs a bird's-eye roadmap. The signed optional-commitment page directly attacks the documented mistake of switching optional midway.",
+      "importance_score": 9,
+      "estimated_pages": 12,
+      "must_have": true,
+      "worksheets": [
+        "12-stage macro roadmap",
+        "Optional subject decision matrix",
+        "Signed optional commitment pledge",
+        "Attempt-strategy planner",
+        "Prelims-Mains-Interview timeline map"
+      ]
+    },
+    {
+      "section_number": 2,
+      "section_name": "Subject & Syllabus Tracker",
+      "section_type": "tracker",
+      "rationale": "Maps all four GS papers, Essay, qualifying languages, and optional papers at topic level. Static-vs-dynamic tagging reflects UPSC's blended nature.",
+      "importance_score": 9,
+      "estimated_pages": 20,
+      "must_have": true,
+      "worksheets": [
+        "GS-I/II/III/IV topic checklists",
+        "Optional Paper I & II tracker",
+        "Static vs dynamic tagging grid",
+        "PYQ-linkage column",
+        "Syllabus completion heatmap"
+      ]
+    },
+    {
+      "section_number": 3,
+      "section_name": "One-Source Discipline Tracker",
+      "section_type": "tracker",
+      "rationale": "Directly solves source hoarding. Aspirant declares ONE source per topic and tracks its revision, preventing the multi-source trap. A genuine market differentiator.",
+      "importance_score": 8,
+      "estimated_pages": 8,
+      "must_have": true,
+      "worksheets": [
+        "Declared source-per-topic ledger",
+        "Source-lock pledge",
+        "Revision-count-per-source grid",
+        "Redundant-material elimination log"
+      ]
+    },
+    {
+      "section_number": 4,
+      "section_name": "Daily & Weekly Study Log",
+      "section_type": "log",
+      "rationale": "Builds the discipline backbone essential to a multi-year preparation; converts intention into daily tracked execution.",
+      "importance_score": 7,
+      "estimated_pages": 16,
+      "must_have": true,
+      "worksheets": [
+        "Daily study log (hours/topics/output)",
+        "Weekly target planner",
+        "Weekly accountability review",
+        "Focus/energy quick-log"
+      ]
+    },
+    {
+      "section_number": 5,
+      "section_name": "Answer Writing Practice Log (Flagship)",
+      "section_type": "log",
+      "rationale": "The single most important section. UPSC is a writing exam and late answer-writing start is the #1 documented mistake. A 7-dimension self-evaluation rubric drives improvement.",
+      "importance_score": 10,
+      "estimated_pages": 30,
+      "must_have": true,
+      "worksheets": [
+        "Weekly answer-count tracker",
+        "7-dimension self-evaluation rubric (intro/structure/content/diagrams/value-add/conclusion/time)",
+        "Model-answer vs my-answer comparison",
+        "Diagram & flowchart practice pages",
+        "Answer-quality trend chart"
+      ]
+    },
+    {
+      "section_number": 6,
+      "section_name": "Essay Practice Log",
+      "section_type": "log",
+      "rationale": "Essay is a documented underprepared paper requiring full-length practice. Kept separate because essays need brainstorming maps and quote/anecdote banks distinct from GS answers.",
+      "importance_score": 8,
+      "estimated_pages": 12,
+      "must_have": true,
+      "worksheets": [
+        "Full essay practice log",
+        "Brainstorming/mind-map sheets",
+        "Quote & anecdote bank",
+        "Philosophical vs analytical essay tracker",
+        "Self-evaluation against essay rubric"
+      ]
+    },
+    {
+      "section_number": 7,
+      "section_name": "GS-IV Ethics Case Study Log",
+      "section_type": "log",
+      "rationale": "Ethics is a documented weak area yet highly scoring and rank-deciding. Dedicated case-study response practice with a thinker/keyword bank.",
+      "importance_score": 8,
+      "estimated_pages": 12,
+      "must_have": true,
+      "worksheets": [
+        "Case-study response tracker",
+        "Ethical dilemma framework sheets",
+        "Thinkers & quotes bank",
+        "Keyword/terminology bank",
+        "Section-A theory practice log"
+      ]
+    },
+    {
+      "section_number": 8,
+      "section_name": "Spaced Revision Tracker (4 Cycles)",
+      "section_type": "tracker",
+      "rationale": "Four revision cycles are recommended; the long timeline makes forgetting the primary enemy. Schedules and tracks re-touch of completed topics.",
+      "importance_score": 9,
+      "estimated_pages": 14,
+      "must_have": true,
+      "worksheets": [
+        "4-cycle revision grid per subject",
+        "Revision due-date scheduler",
+        "Confidence-level per revision",
+        "Pre-Prelims and pre-Mains revision sprints"
+      ]
+    },
+    {
+      "section_number": 9,
+      "section_name": "CSAT Discipline Tracker",
+      "section_type": "tracker",
+      "rationale": "Directly attacks the CSAT 33% qualifying-threshold failure. Year-round weekly practice with a qualifying-readiness gauge so it is never neglected.",
+      "importance_score": 8,
+      "estimated_pages": 10,
+      "must_have": true,
+      "worksheets": [
+        "Weekly CSAT practice log",
+        "Section-wise accuracy (comprehension/reasoning/maths)",
+        "Qualifying-readiness gauge (33% threshold)",
+        "Weak-area drill tracker"
+      ]
+    },
+    {
+      "section_number": 10,
+      "section_name": "Prelims Mock Analytics & 75-Day Sprint",
+      "section_type": "analytics",
+      "rationale": "Daily full-length mocks in the final 75 days demand systematic score and accuracy tracking with negative-marking discipline.",
+      "importance_score": 9,
+      "estimated_pages": 16,
+      "must_have": true,
+      "worksheets": [
+        "Daily mock score tracker",
+        "Sectional accuracy trends",
+        "Negative-marking/risk tracker",
+        "Attempt-vs-accuracy optimization",
+        "75-day sprint planner"
+      ]
+    },
+    {
+      "section_number": 11,
+      "section_name": "Error & Mistake Logbook",
+      "section_type": "log",
+      "rationale": "Error tracking is flagged critical. Classifying MCQ errors (silly/conceptual/elimination/guess) and recurring patterns drives score improvement.",
+      "importance_score": 9,
+      "estimated_pages": 12,
+      "must_have": true,
+      "worksheets": [
+        "MCQ error classification log",
+        "Recurring-mistake pattern tracker",
+        "Concept-gap log",
+        "Repeat-error elimination checklist"
+      ]
+    },
+    {
+      "section_number": 12,
+      "section_name": "Mains Mock & Answer-Quality Analytics",
+      "section_type": "analytics",
+      "rationale": "Weekly full Mains mocks during the Mains sprint require tracking writing speed, completion percentage, and examiner-style feedback.",
+      "importance_score": 8,
+      "estimated_pages": 12,
+      "must_have": true,
+      "worksheets": [
+        "Mains mock score log",
+        "Writing speed & completion % tracker",
+        "Examiner-feedback log",
+        "Paper-wise weakness map"
+      ]
+    },
+    {
+      "section_number": 13,
+      "section_name": "Current Affairs Tracker",
+      "section_type": "tracker",
+      "rationale": "Current affairs are central to UPSC across Prelims and Mains. Monthly consolidation and linkage to static syllabus prevent information overload.",
+      "importance_score": 7,
+      "estimated_pages": 10,
+      "must_have": false,
+      "worksheets": [
+        "Monthly CA consolidation sheets",
+        "Theme-based linkage to static syllabus",
+        "Schemes/reports/indices log",
+        "Editorial opinion notes"
+      ]
+    },
+    {
+      "section_number": 14,
+      "section_name": "Active Recall & Flashcard Log",
+      "section_type": "log",
+      "rationale": "Flashcard/Anki is relevant for facts, schemes, reports, and terminology that must be recalled rapidly.",
+      "importance_score": 6,
+      "estimated_pages": 8,
+      "must_have": false,
+      "worksheets": [
+        "Fact/scheme/report flashcard index",
+        "Anki-deck review tracker",
+        "Quick-recall terminology sheets"
+      ]
+    },
+    {
+      "section_number": 15,
+      "section_name": "Interview / Personality Test Prep",
+      "section_type": "tracker",
+      "rationale": "The final stage needs DAF-based preparation, mock interview logging, and current opinion development — distinct from written prep.",
+      "importance_score": 7,
+      "estimated_pages": 10,
+      "must_have": true,
+      "worksheets": [
+        "DAF question bank builder",
+        "Mock interview feedback log",
+        "Current-opinion development sheets",
+        "Hobby/background deep-dive prep"
+      ]
+    },
+    {
+      "section_number": 16,
+      "section_name": "Phase Reviews & Reflection",
+      "section_type": "reflection",
+      "rationale": "A multi-year marathon needs periodic course-correction and motivation anchors to prevent burnout and drift.",
+      "importance_score": 6,
+      "estimated_pages": 8,
+      "must_have": false,
+      "worksheets": [
+        "Monthly review & course-correction",
+        "Phase-transition checklists",
+        "Motivation anchor pages",
+        "Final reflection before each stage"
+      ]
+    }
+  ],
+  "excluded_components": [
+    {
+      "component": "Formula Vault / Derivation Tracker",
+      "reason": "Formula retention is not critical for UPSC; it is a writing and analysis exam, not a computation exam. Including a formula vault would waste pages and signal a misunderstanding of the exam."
+    },
+    {
+      "component": "AIR / Rank Dashboard",
+      "reason": "UPSC provides no real-time rank feedback during preparation and final rank is unpredictable, unlike GATE. Replaced with stage-specific readiness gauges."
+    },
+    {
+      "component": "Single Generic Exam Week Checklist",
+      "reason": "UPSC has three distinct exam events (Prelims, Mains, Interview). A single checklist is inadequate; checklists are folded into each stage-specific section."
+    },
+    {
+      "component": "Standalone Heavy PYQ Tracker",
+      "reason": "PYQ analysis matters but is integrated into the Subject Tracker and Answer Writing Log to preserve page budget for the flagship answer-writing system rather than duplicating it."
+    },
+    {
+      "component": "Generic 30-Day Countdown",
+      "reason": "Replaced by purpose-built 75-day Prelims sprint and Mains sprint sections that reflect UPSC's actual multi-stage rhythm."
+    }
+  ],
+  "total_estimated_pages": 200,
+  "unique_differentiators": [
+    "One-Source Discipline Tracker that forces source-limiting and directly attacks source hoarding",
+    "Flagship Answer Writing Practice Log with 7-dimension self-evaluation rubric launched from Foundation phase",
+    "Signed Optional Commitment pledge to prevent mid-prep optional switching",
+    "Dedicated CSAT Discipline Tracker with 33% qualifying-readiness gauge",
+    "Separate Essay and GS-IV Ethics logs targeting the two most underprepared papers",
+    "Stage-specific sprint architecture (75-day Prelims, Mains sprint) instead of generic countdowns"
+  ],
+  "custom_sections": [
+    {
+      "name": "One-Source Discipline Tracker",
+      "reason": "Source hoarding is a documented top mistake unique to UPSC's vast syllabus.",
+      "description": "A ledger where the aspirant declares ONE source per topic, locks it with a pledge, and tracks revision count per source while logging eliminated redundant material."
+    },
+    {
+      "name": "CSAT Discipline Tracker",
+      "reason": "Neglecting CSAT and failing the 33% threshold disqualifies otherwise strong candidates.",
+      "description": "Year-round weekly CSAT practice log with section-wise accuracy and a qualifying-readiness gauge that keeps CSAT from being ignored."
+    },
+    {
+      "name": "GS-IV Ethics Case Study Log",
+      "reason": "Ethics is documented as underprepared yet is rank-deciding and highly scoring.",
+      "description": "Dedicated case-study response practice with ethical-dilemma frameworks, a thinkers/quotes bank, and terminology bank."
+    }
+  ]
+}

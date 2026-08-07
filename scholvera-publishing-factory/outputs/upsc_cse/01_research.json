@@ -1,0 +1,35 @@
+{
+  "exam_name": "UPSC Civil Services Examination (CSE)",
+  "exam_slug": "upsc_cse",
+  "country": "India",
+  "exam_body": "Union Public Service Commission (UPSC)",
+  "exam_frequency": "Annual (one cycle per year)",
+  "typical_prep_months": 18,
+  "exam_format": "Three stages: Prelims (objective MCQ), Mains (subjective/descriptive), Interview (personality test)",
+  "annual_candidates_estimate": "Approximately 900,000-1,100,000 registrations annually (estimated ~500,000-600,000 actual Prelims attendance)",
+  "market_growth": "stable",
+  "buyer_profile": {
+    "audience": "Graduate civil services aspirants, including fresh graduates, working professionals, and full-time aspirants in coaching hubs",
+    "age_range": "21-32",
+    "spending_power": "medium",
+    "price_sensitivity": "medium",
+    "preferred_format": "both"
+  },
+  "competition": {
+    "intensity": "high",
+    "existing_workbooks": true,
+    "competitor_weakness": "Market is flooded with content books but underserved on process/discipline tools; weak integrated planners, poor revision-tracking, and limited UPSC-specific answer-writing workbooks",
+    "price_range": "Rs 200-800 (content guidebooks), Rs 200-500 (planners/workbooks)"
+  },
+  "workbook_suitability": {
+    "suitable": true,
+    "rationale": "The core aspirant challenge is process, strategy, revision discipline, and answer-writing practice rather than content access, making a process-oriented workbook valuable. However, the dynamic, vast knowledge base means it should NOT attempt to be a content book.",
+    "ideal_format": "Preparation companion workbook with daily/weekly planners, spaced revision trackers, Prelims MCQ practice logs, Mains answer-writing frameworks with self-evaluation rubrics, and current-affairs note-making pages"
+  },
+  "market_gap": "Lack of an integrated, UPSC-specific preparation workbook that manages the multi-stage marathon (planning + revision tracking + answer-writing practice), as opposed to the saturated content-book segment",
+  "recommended_product_angle": "A 'UPSC Preparation Operating System' workbook focused on process, discipline, spaced revision, and answer-writing practice that complements existing content books and coaching rather than competing on content",
+  "opportunity_score": 68,
+  "opportunity_rationale": "Massive, stable aspirant base and a genuine unmet need for process/discipline tools create real opportunity. However, the market is highly saturated, brand-trust barriers are high, discovery is dominated by influencer ecosystems, and aspirants gravitate to established names, limiting near-term commercial confidence.",
+  "gate_decision": "FAIL",
+  "gate_reason": "Despite strong demand and a clear product angle, intense competition, high brand-trust barriers, and influencer-dominated discovery channels reduce the realistic opportunity score below the 75 threshold. Viable only with strong differentiation and a robust community/influencer distribution strategy."
+}

@@ -1,0 +1,15 @@
+{
+  "exam_slug": "upsc_cse",
+  "manuscript_file": "outputs/upsc_cse/08_full_manuscript.md",
+  "total_sections": 10,
+  "total_estimated_pages": 216,
+  "assembly_checks": {
+    "all_sections_present": true,
+    "copyright_complete": true,
+    "no_placeholders_found": true,
+    "no_external_urls": true,
+    "toc_present": true
+  },
+  "issues_found": [],
+  "status": "COMPLETE"
+}

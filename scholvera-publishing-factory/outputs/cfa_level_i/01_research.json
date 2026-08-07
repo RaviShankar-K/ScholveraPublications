@@ -1,0 +1,35 @@
+{
+  "exam_name": "CFA Level I",
+  "exam_slug": "cfa_level_i",
+  "country": "US",
+  "exam_body": "CFA Institute",
+  "exam_frequency": "Four times per year (Feb, May, Aug, Nov)",
+  "typical_prep_months": 5,
+  "exam_format": "Computer-based, multiple-choice (180 questions across two sessions)",
+  "annual_candidates_estimate": "Estimated tens of thousands of US-based candidates annually (low-to-mid hundreds of thousands globally)",
+  "market_growth": "stable",
+  "buyer_profile": {
+    "audience": "Finance students, MBA candidates, and early-career working professionals in investment and corporate finance",
+    "age_range": "21-32",
+    "spending_power": "high",
+    "price_sensitivity": "medium",
+    "preferred_format": "both"
+  },
+  "competition": {
+    "intensity": "high",
+    "existing_workbooks": true,
+    "competitor_weakness": "Dominant providers focus on content and question banks; few offer a dedicated, low-cost structured study planning and accountability companion",
+    "price_range": "Standalone notes $300-$600; full packages $700-$1,500+; a planner/workbook would sit at $20-$45"
+  },
+  "workbook_suitability": {
+    "suitable": false,
+    "rationale": "The massive curriculum is best learned via digital question banks and video lectures, which a static content workbook cannot match. Only a narrow planner/tracker niche is viable, not a full content product.",
+    "ideal_format": "Study planner and progress tracker: weekly schedules, topic-weight trackers, formula logs, and mock-exam score analytics"
+  },
+  "market_gap": "A structured, low-cost physical study planner/accountability companion to use alongside existing digital QBanks and video courses",
+  "recommended_product_angle": "Position as the 'study system' companion that keeps candidates on track across their 300-hour, 4-6 month prep, complementing rather than competing with content providers",
+  "opportunity_score": 48,
+  "opportunity_rationale": "Strong, stable market with high-spending buyers, but the content prep space is saturated and dominated by entrenched digital providers. Only a narrow planner niche is open, competing against free DIY templates, limiting volume and upside.",
+  "gate_decision": "FAIL",
+  "gate_reason": "Opportunity score below 75. Despite an attractive audience, the CFA prep market is saturated and content-driven toward digital tools; a physical workbook fits only a narrow, low-margin planning niche with weak differentiation against free alternatives."
+}

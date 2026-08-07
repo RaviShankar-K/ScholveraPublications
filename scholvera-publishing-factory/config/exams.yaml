@@ -1,0 +1,114 @@
+# Known exam configurations. Add new exams here for faster pipeline initialization.
+# The pipeline can also research unknown exams from scratch.
+
+known_exams:
+  gate_ee:
+    full_name: "GATE Electrical Engineering"
+    slug: gate_ee
+    country: India
+    platform: pothi
+    audience: engineering_students
+    exam_body: "IITs and IISc on behalf of Government of India"
+    frequency: annual
+    typical_prep_months: 12
+    workbook_type: comprehensive_tracker
+    reference_book: "reference_books/gate_ee/GATE_EE_2027_Build_Script.py"
+
+  gate_cs:
+    full_name: "GATE Computer Science"
+    slug: gate_cs
+    country: India
+    platform: pothi
+    audience: engineering_students
+    exam_body: "IITs and IISc"
+    frequency: annual
+    typical_prep_months: 12
+    workbook_type: comprehensive_tracker
+
+  gate_ec:
+    full_name: "GATE Electronics and Communication"
+    slug: gate_ec
+    country: India
+    platform: pothi
+    audience: engineering_students
+    exam_body: "IITs and IISc"
+    frequency: annual
+    typical_prep_months: 12
+    workbook_type: comprehensive_tracker
+
+  gate_me:
+    full_name: "GATE Mechanical Engineering"
+    slug: gate_me
+    country: India
+    platform: pothi
+    audience: engineering_students
+    exam_body: "IITs and IISc"
+    frequency: annual
+    typical_prep_months: 12
+    workbook_type: comprehensive_tracker
+
+  upsc_cse:
+    full_name: "UPSC Civil Services Examination"
+    slug: upsc_cse
+    country: India
+    platform: pothi
+    audience: aspirants_graduates
+    exam_body: "Union Public Service Commission"
+    frequency: annual
+    typical_prep_months: 18
+    workbook_type: subject_planner_with_answer_practice
+
+  cfa_level_1:
+    full_name: "CFA Level I"
+    slug: cfa_level_1
+    country: US
+    platform: amazon_kdp
+    audience: finance_students_professionals
+    exam_body: "CFA Institute"
+    frequency: three_times_annual
+    typical_prep_months: 6
+    workbook_type: reading_tracker_formula_vault_mock_analytics
+
+  usmle_step1:
+    full_name: "USMLE Step 1"
+    slug: usmle_step1
+    country: US
+    platform: amazon_kdp
+    audience: medical_students
+    exam_body: "USMLE / NBME / FSMB"
+    frequency: continuous
+    typical_prep_months: 4
+    workbook_type: system_tracker_qbank_anki_nbme_analytics
+
+  pmp:
+    full_name: "PMP Certification"
+    slug: pmp
+    country: US
+    platform: amazon_kdp
+    audience: project_managers_professionals
+    exam_body: "Project Management Institute"
+    frequency: continuous
+    typical_prep_months: 3
+    workbook_type: domain_tracker_scenario_practice_readiness
+
+  jee_advanced:
+    full_name: "JEE Advanced"
+    slug: jee_advanced
+    country: India
+    platform: pothi
+    audience: school_students_class_12
+    exam_body: "IITs"
+    frequency: annual
+    typical_prep_months: 24
+    workbook_type: chapter_tracker_pyq_formula_mock_analytics
+
+  cat:
+    full_name: "CAT (Common Admission Test)"
+    slug: cat
+    country: India
+    platform: pothi
+    audience: graduates_mba_aspirants
+    exam_body: "IIMs"
+    frequency: annual
+    typical_prep_months: 8
+    workbook_type: section_tracker_mock_analytics_verbal_quant_di

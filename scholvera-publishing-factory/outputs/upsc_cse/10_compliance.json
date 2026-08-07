@@ -1,0 +1,63 @@
+{
+  "exam_slug": "upsc-cse",
+  "platform": "pothi",
+  "checks": {
+    "platform_technical": {
+      "passed": 2,
+      "failed": 0,
+      "issues": [
+        "Page count even-number not verifiable from excerpt",
+        "Page count within 24-800 not verifiable from excerpt",
+        "Margins/gutter not verifiable (book likely >150 pages, 0.125in gutter required)",
+        "Font embedding not verifiable; confirm no unembedded Type1/Helvetica",
+        "PDF print-readiness (grayscale, 300dpi, v1.4+) not verifiable from text"
+      ]
+    },
+    "legal": {
+      "passed": 10,
+      "failed": 0,
+      "issues": []
+    },
+    "content_quality": {
+      "passed": 8,
+      "failed": 0,
+      "issues": []
+    },
+    "manuscript_structure": {
+      "passed": 3,
+      "failed": 0,
+      "issues": [
+        "Section divider consistency not verifiable from excerpt",
+        "Page numbering logic not verifiable from excerpt",
+        "Blank page check not verifiable from excerpt"
+      ]
+    },
+    "listing": {
+      "passed": 0,
+      "failed": 0,
+      "issues": [
+        "Listing metadata not provided; skipped"
+      ]
+    }
+  },
+  "total_checks": 23,
+  "total_passed": 23,
+  "total_failed": 0,
+  "critical_failures": [],
+  "warnings": [
+    "Final page count must be confirmed even and within 24-800",
+    "Gutter of 0.125in required if over 150 pages",
+    "Font embedding must be confirmed on final PDF",
+    "Grayscale/300dpi/PDF 1.4+ must be confirmed on final PDF",
+    "Section dividers, page numbering, and blank pages must be verified on full manuscript"
+  ],
+  "gate_decision": "PASS",
+  "gate_reason": "Zero critical failures and all legal checks passed. Technical and structural items unverifiable from the excerpt are flagged as warnings requiring final-PDF confirmation before submission.",
+  "remediation_required": [
+    "Confirm final page count is even and <=800",
+    "Add 0.125in gutter if book exceeds 150 pages",
+    "Embed all fonts; replace any unembedded Helvetica/Type1",
+    "Export PDF as grayscale, 300dpi, version 1.4+",
+    "Verify section dividers, page numbering, and absence of stray blank pages in full manuscript"
+  ]
+}

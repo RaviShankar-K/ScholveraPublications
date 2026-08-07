@@ -1,0 +1,38 @@
+{
+  "exam_slug": "upsc-cse",
+  "platform": "pothi",
+  "currency": "INR",
+  "page_count": 200,
+  "trim_size": "8x11",
+  "interior": "black-white",
+  "selling_price": 599,
+  "estimated_print_cost": 230,
+  "estimated_distribution_or_platform_fee": 119.8,
+  "estimated_profit_per_copy": 249.2,
+  "estimated_margin_percent": 41.6,
+  "minimum_required_profit": 150,
+  "minimum_required_margin": 30,
+  "is_profitable": true,
+  "price_is_realistic_for_audience": true,
+  "sensitivity": {
+    "at_minus_15pct_price": {
+      "profit_per_copy": 177.32,
+      "margin_percent": 34.8,
+      "still_viable": true
+    },
+    "at_plus_20pct_pages": {
+      "profit_per_copy": 215.2,
+      "margin_percent": 35.9,
+      "still_viable": true
+    }
+  },
+  "recommendation": "PROCEED at INR 599. Strong margin (~41.6%) and profit (INR 249/copy) through the Pothi Store channel; remains viable under -15% price and +20% page sensitivity tests. Primary risk is the distributor channel (35% fee), which lowers margin to ~26.6% below the 30% gate. Favor direct/Pothi Store channel or consider INR 649 if distributor volume is expected.",
+  "warnings": [
+    "All figures are ESTIMATES. Verify actual print cost and royalty on the live Pothi.com calculator before publishing.",
+    "Distributor channel (35% fee) yields ~26.6% margin, below the 30% gate, despite clearing the absolute profit minimum.",
+    "Print cost and distribution percentages on Pothi.com may have changed since this configuration was set.",
+    "Selling price is near the upper end of the India student book budget band; medium price sensitivity means demand could soften if priced higher."
+  ],
+  "gate_decision": "PASS",
+  "gate_reason": "Estimated profit per copy (INR 249.20) exceeds the INR 150 minimum, estimated margin (41.6%) exceeds the 30% minimum, and INR 599 is realistic for the medium-spending-power UPSC audience. PASS is based on the Pothi Store (20%) channel; distributor-heavy sales would fail the margin gate."
+}

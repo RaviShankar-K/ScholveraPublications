@@ -1,0 +1,64 @@
+{
+  "exam_slug": "upsc-cse",
+  "iteration": 2,
+  "scores": {
+    "student_value": 18,
+    "workbook_utility": 8,
+    "commercial_appeal": 22,
+    "content_completeness": 10,
+    "usability": 30,
+    "design_consistency": 55,
+    "publishability": 35,
+    "differentiation": 20
+  },
+  "overall_score": 25,
+  "gate_decision": "FAIL",
+  "gate_reason": "Manuscript contains no workbook content. Blueprint has 0 sections, Table of Contents is empty, 'What This Workbook Contains' is blank, and no worksheets/trackers exist. workbook_utility=8 (<85), publishability=35 (<90), commercial_appeal=22 (<80) — all three gate criteria fail. Additionally, raw blueprint JSON leaked into the manuscript body.",
+  "strengths": [
+    "Copyright page is comprehensive and legally robust",
+    "No-affiliation disclaimer correctly names UPSC and disclaims endorsement",
+    "No-results-guarantee and accuracy disclaimers are well-worded and refund-protective",
+    "Welcome page voice is on-brand and motivational without fluff",
+    "Blueprint differentiators are conceptually best-in-class for the UPSC segment"
+  ],
+  "weaknesses": [
+    "Blueprint contains 0 planned sections — no content to review",
+    "Table of Contents is empty (header only)",
+    "'What This Workbook Contains' bullet block is blank",
+    "No fillable worksheets, trackers, or practice pages exist anywhere",
+    "Raw blueprint JSON (Unique Differentiators array) leaked into manuscript body text",
+    "Stated differentiators exist only in metadata, never implemented",
+    "200 pages / 599 INR price point is entirely unjustified by current content"
+  ],
+  "feedback_for_book_architect": [
+    "Produce a complete section blueprint — current blueprint has 0 sections, the primary blocker",
+    "Create sections that concretely implement all 5 stated differentiators",
+    "Mandatory coverage: Prelims tracker, CSAT log, Mains facing-page answer-writing + rubric, Optional tracker, Essay tracker, Ethics/GS4 tracker, Current Affairs processing, Limited-Source commitment, Revision cycles, Mock analysis, Interview prep",
+    "Provide content for the 'What This Workbook Contains' list"
+  ],
+  "feedback_for_section_writer": [
+    "Write each worksheet with a clear title, 1-2 line instruction, and a fillable labeled table",
+    "Implement the facing-page rubric system explicitly (answer space left, evaluation rubric right)",
+    "Make the limited-source commitment system a concrete fillable page, not a concept",
+    "Ensure current affairs processing sheets convert daily news into answer-ready mapped notes"
+  ],
+  "feedback_for_manuscript_assembler": [
+    "CRITICAL: Strip the raw blueprint JSON ('Blueprint Unique Differentiators: [...]') from the manuscript body",
+    "Generate a real Table of Contents from the section list with accurate page numbers",
+    "Remove empty header-only pages and blank bullet blocks",
+    "Verify the manuscript reaches ~200 pages with real content, not padding"
+  ],
+  "critical_issues": [
+    "Zero sections / no workbook content exists",
+    "Raw JSON metadata leaked into manuscript body",
+    "Empty Table of Contents",
+    "Empty 'What This Workbook Contains' block"
+  ],
+  "priority_fixes": [
+    "Book Architect: build the full section blueprint to unblock all downstream work",
+    "Section Writer: author all worksheets and trackers",
+    "Manuscript Assembler: remove leaked JSON and rebuild the Table of Contents",
+    "Populate the welcome-page contents list",
+    "Re-assemble and resubmit for full multi-perspective review"
+  ]
+}

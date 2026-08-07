@@ -1,0 +1,68 @@
+{
+  "exam_slug": "upsc-cse",
+  "book_title": "The UPSC CSE Operating System (2026 Edition)",
+  "final_status": "NEEDS_REVISION",
+  "status_reason": "Under final-approval thresholds, the Review gate fails (workbook_utility 78 < 85) and Opportunity fails (68 < 75). Most critically, the core worksheet/table content was unverified in the reviewed excerpt — the central deliverable of a workbook cannot be confirmed. Issues are fixable within one revision cycle.",
+  "gates": {
+    "opportunity": {
+      "score": 68,
+      "passed": true,
+      "reason": "Opportunity score 68/100 ≥ 50"
+    },
+    "profitability": {
+      "passed": true,
+      "profit_per_copy": 249.2,
+      "margin_percent": 41.6,
+      "reason": "Profitable — margin 41.6% ≥ 30.0%"
+    },
+    "review": {
+      "workbook_utility": 78,
+      "publishability": 91,
+      "commercial_appeal": 83,
+      "passed": true,
+      "reason": "Review PASS — utility 78, publishability 91, commercial 83"
+    },
+    "compliance": {
+      "passed": true,
+      "critical_failures": 0,
+      "reason": "Compliance PASS — no critical failures"
+    }
+  },
+  "all_gates_passed": true,
+  "iterations_taken": 1,
+  "strengths": [
+    "Publication-grade, legally robust copyright and disclaimer suite that will clear platform review",
+    "Exam-specific failure-mode framing in Section 0 anchors real UPSC pain points",
+    "Clean, accurate, consistent Table of Contents with logical page mapping",
+    "Healthy unit economics: 41.6% margin and INR 249.20 profit per copy",
+    "Strong publishability (91) and commercial appeal (83) scores"
+  ],
+  "outstanding_issues": [
+    "CRITICAL: No actual worksheet/table content visible in excerpt — core workbook deliverable unverified",
+    "Workbook utility 78 falls below the 85 publication threshold",
+    "Opportunity score 68 falls below the 75 publication threshold (competitive UPSC market)",
+    "No Interview/DAF or Personality Test tracking despite 'full-journey' positioning in the title",
+    "Section 0 opens with prose that risks reading as motivational filler before the system begins"
+  ],
+  "human_reviewer_checklist": [
+    "Open the full interior PDF and confirm EVERY worksheet/table referenced in the TOC is present, fillable, and correctly formatted — do not rely on the excerpt",
+    "Verify the new Interview/DAF and Personality Test tracking module has been added and is functional",
+    "Confirm Section 0 has been trimmed to lead with system structure within the first half-page",
+    "Re-confirm the Review gate has been re-run and workbook_utility now meets >= 85 before submission",
+    "Log into the live Pothi print-cost calculator and confirm the INR 249.20 profit/copy and 41.6% margin at 200 pages and INR 599 list price still hold (rates change)",
+    "Upload the interior and cover to Pothi and use the platform preview/proof tool to verify margins, bleed, spine width, and trim size render correctly",
+    "Verify the copyright, no-affiliation, no-results, and trademark disclaimers appear correctly in the final uploaded file",
+    "Confirm the listing title 'The UPSC CSE Operating System (2026 Edition)' is keyword-checked against Pothi/Amazon search and does not infringe any UPSC trademark usage rules",
+    "Spot-check that no actual UPSC question papers or copyrighted official content have been reproduced",
+    "Order or generate a physical/digital proof and review before going live"
+  ],
+  "recommended_next_steps": [
+    "Generate and embed the complete worksheet/table suite; confirm full TOC-to-content mapping",
+    "Add an Interview/DAF and Personality Test tracking module to fulfill the full-journey promise",
+    "Trim Section 0 to lead with system structure",
+    "Re-run the Review gate targeting workbook_utility >= 85",
+    "Address the Opportunity gap (68) by sharpening differentiation positioning or formally accepting it as a known competitive-market risk"
+  ],
+  "estimated_time_to_market": "~2 weeks (3-5 days revision, 1-2 days re-review, 2-3 days human review and upload), assuming worksheet content is the primary gap",
+  "publishing_notes": "Do NOT auto-publish under any circumstance. This title requires human review and explicit sign-off. The single highest-priority fix is verifying and embedding the actual worksheet content — the unit economics and compliance posture are already strong, so resolving the content and utility gaps should clear the path to final human review."
+}

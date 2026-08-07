@@ -1,0 +1,50 @@
+{
+  "exam_slug": "upsc-cse",
+  "platform": "pothi",
+  "book_title": "The UPSC CSE Operating System",
+  "book_subtitle": "Plan. Track. Write. Revise. — Your 18-Month Execution Journal",
+  "front_cover": {
+    "series_badge": "Scholvera Exam Prep Series",
+    "year_banner": "18-Month Execution System",
+    "main_title": "THE UPSC CSE OPERATING SYSTEM",
+    "subtitle": "Plan. Track. Write. Revise. — Your 18-Month Execution Journal",
+    "tagline": "Plan. Track. Write. Revise.",
+    "format_badges": "8 × 11 in · Black & White Interior · Paperback · 216 Pages",
+    "publisher": "Scholvera Publications"
+  },
+  "spine": {
+    "title": "THE UPSC CSE OPERATING SYSTEM",
+    "publisher": "Scholvera",
+    "year": null
+  },
+  "back_cover": {
+    "headline": "You don't lack content. You lack a system.",
+    "bullets": [
+      "18-Month Execution Calendar — break the marathon into daily, weekly, and monthly accountable targets.",
+      "Spaced Revision Tracker — built-in revision cycles so retention compounds.",
+      "Answer-Writing Logs — structured templates to practice, self-evaluate, and improve Mains answers.",
+      "Test & Mock Analysis Sheets — convert every score into a corrective action.",
+      "Backlog & Momentum Dashboards — spot slippage before it becomes a crisis."
+    ],
+    "audience_statement": "For serious UPSC CSE aspirants — fresh graduates, working professionals, and full-time aspirants who already have the books and coaching, but need the discipline to execute.",
+    "publisher_info": "Scholvera Publications · contact@scholvera.com"
+  },
+  "design_direction": {
+    "color_palette": "Premium dark cover: deep charcoal/near-black background (#111418), electric/steel blue accent (#2E6FF2), off-white text (#EDEFF2), optional subtle silver gridlines. High contrast, max 2 active accents.",
+    "typography": "Bold geometric/grotesque sans-serif for title; clean humanist sans for body; optional monospaced accent on 'SYSTEM' for an OS/console feel.",
+    "style": "Premium, structured, dashboard/instrument-panel inspired — professional, not playful. Subtle grids and modular blocks; no clip-art or motivational clutter.",
+    "target_emotion": "This is a serious operating system for a serious aspirant — I am in control of my preparation."
+  },
+  "technical_specs": {
+    "format": "PDF",
+    "color_space": "CMYK",
+    "trim_size": "8x11",
+    "spine_width_inches": 0.4864,
+    "full_cover_width_inches": 16.7364,
+    "full_cover_height_inches": 11.25,
+    "bleed_inches": 0.125,
+    "barcode_clear_area": "2 × 1.2 inches, bottom-right of back cover, kept clear/light for legibility",
+    "notes": "Single full-spread layout: Back + Spine + Front. Dark background bleeds to all edges. Keep spine text within ~0.36 in safe band; keep critical text ≥0.25 in from trim. Spine width based on 216 pages × 0.002252 (60 gsm)."
+  },
+  "annual_edition_strategy": "UPSC CSE is annual, but this is a process/execution workbook with year-agnostic value. Do NOT print a calendar year (the 18-month window straddles two years and dating it shortens shelf life). Use an evergreen 'Edition N' / '18-Month Execution System' banner; future editions change only the small edition marker for brand consistency and fast re-release."
+}

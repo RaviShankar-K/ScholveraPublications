@@ -1,0 +1,93 @@
+# Platform publishing rules — verify all values against live platform specs before publishing.
+# These are configurable estimates. Pothi.com and Amazon KDP update their specs periodically.
+
+pothi:
+  notes: "Verify latest Pothi.com specs at pothi.com/pothi/help before submitting."
+  trim_sizes:
+    - "8x11"
+    - "8.5x11"
+    - "6x9"
+    - "5.5x8.5"
+  preferred_trim: "8x11"
+  interior_types:
+    - black-white
+    - color
+  preferred_interior: black-white
+  margins:
+    inner_min_inch: 0.75
+    outer_min_inch: 0.5
+    top_min_inch: 0.5
+    bottom_min_inch: 0.5
+    gutter_note: "Add 0.125 inch gutter for books over 150 pages"
+  bleed:
+    required: false
+    bleed_inch: 0.125
+  page_count:
+    min: 24
+    max: 800
+    must_be_multiple_of: 2
+  pdf_requirements:
+    version: "1.4 or higher"
+    color_space: "Grayscale for BW interior"
+    fonts: "All fonts must be embedded"
+    resolution_dpi: 300
+  cover:
+    format: PDF
+    color_space: CMYK
+    bleed_inch: 0.125
+    spine_width_formula: "pages * 0.002252 inches (60 gsm paper)"
+    barcode_area: "Bottom-right of back cover, min 2x1.2 inches clear"
+  copyright_required: true
+  trademark_disclaimer_required: true
+  affiliation_disclaimer_required: true
+
+amazon_kdp:
+  notes: "Verify latest KDP specs at kdp.amazon.com/en_US/help/topic/G201834180 before submitting."
+  trim_sizes:
+    - "8.5x11"
+    - "8x10"
+    - "6x9"
+    - "5.5x8.5"
+    - "5x8"
+  preferred_trim: "8.5x11"
+  interior_types:
+    - black-white
+    - color
+  preferred_interior: black-white
+  margins:
+    inner_min_inch: 0.75
+    outer_min_inch: 0.5
+    top_min_inch: 0.5
+    bottom_min_inch: 0.75
+    gutter_note: "KDP adds gutter based on page count automatically if using their templates"
+  bleed:
+    required: false
+    bleed_inch: 0.125
+  page_count:
+    min: 24
+    max: 828
+    must_be_multiple_of: 2
+  pdf_requirements:
+    version: "PDF/X-1a:2001 preferred"
+    color_space: "Grayscale for BW"
+    fonts: "All fonts must be embedded — no standard Type1 unembedded fonts"
+    resolution_dpi: 300
+  cover:
+    format: PDF
+    color_space: CMYK
+    bleed_inch: 0.125
+    spine_width_formula: "page_count / 444 inches (white paper, 60# interior)"
+    barcode_area: "Reserved automatically by KDP; leave bottom-right 2x1.2 inches clear"
+  royalty:
+    paperback_60_percent_rate: 0.60
+    paperback_35_percent_rate: 0.35
+    note: "60% royalty applies to expanded distribution; verify current rates on KDP dashboard"
+  print_cost_formula:
+    us_bw: "0.85 + (page_count * 0.012)"
+    note: "Estimate only — actual cost shown in KDP pricing calculator"
+  categories_max: 2
+  keywords_fields: 7
+  description_max_chars: 4000
+  copyright_required: true
+  trademark_disclaimer_required: true
+  affiliation_disclaimer_required: true

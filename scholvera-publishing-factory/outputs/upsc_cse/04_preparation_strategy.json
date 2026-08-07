@@ -1,0 +1,156 @@
+{
+  "exam_slug": "upsc-cse",
+  "recommended_prep_workflow": [
+    {
+      "phase": "Foundation",
+      "duration": "Months 1-4",
+      "primary_activities": [
+        "Read NCERTs and standard reference books",
+        "Build conceptual base across all GS subjects",
+        "Finalize and lock optional subject",
+        "Start daily newspaper reading and current affairs notes"
+      ],
+      "key_tools_needed": [
+        "NCERT and standard book tracker",
+        "Subject-wise note templates",
+        "Daily current affairs log",
+        "Syllabus mapping checklist"
+      ],
+      "success_metrics": [
+        "Core static syllabus covered once",
+        "Optional decided and begun",
+        "Daily current affairs habit established"
+      ]
+    },
+    {
+      "phase": "Depth + Answer Writing Launch",
+      "duration": "Months 4-8",
+      "primary_activities": [
+        "Build optional subject depth (both papers)",
+        "Begin answer writing 3-5 questions per day",
+        "Topic-wise Prelims MCQ practice",
+        "Integrate current affairs with static topics",
+        "Start Ethics keyword/case-study framework"
+      ],
+      "key_tools_needed": [
+        "Answer writing journal with model structures",
+        "PYQ bank (topic-wise)",
+        "Value-addition notes (quotes, data, examples)",
+        "MCQ error log"
+      ],
+      "success_metrics": [
+        "Optional 60-70% complete",
+        "Consistent daily answer writing",
+        "Improving MCQ accuracy on topic tests"
+      ]
+    },
+    {
+      "phase": "Prelims Sprint",
+      "duration": "Last 60-75 days before Prelims",
+      "primary_activities": [
+        "Daily full-length timed Prelims mocks",
+        "Mock analysis and elimination technique drills",
+        "Weekly CSAT timed practice",
+        "Rapid revision of static notes and current affairs",
+        "Stop new material intake"
+      ],
+      "key_tools_needed": [
+        "Full-length mock test series",
+        "Mock analysis tracker",
+        "One-liner revision sheets",
+        "CSAT practice set"
+      ],
+      "success_metrics": [
+        "30-40 full mocks completed",
+        "Consistent scores above cutoff",
+        "CSAT comfortably clearing 33%"
+      ]
+    },
+    {
+      "phase": "Mains Sprint",
+      "duration": "~90 days between Prelims and Mains",
+      "primary_activities": [
+        "Full-length Mains answer writing under timed conditions",
+        "Intensive optional revision",
+        "2-3 full essays written and reviewed",
+        "Memorize value-addition material",
+        "Ethics case-study practice"
+      ],
+      "key_tools_needed": [
+        "Mains full-length test series",
+        "Essay practice templates",
+        "Optional revision notes",
+        "Answer feedback log"
+      ],
+      "success_metrics": [
+        "All GS + optional + essay mocks attempted",
+        "Improved structure and time management",
+        "Strong value-addition recall"
+      ]
+    },
+    {
+      "phase": "Interview / Personality Test",
+      "duration": "Post-Mains (4-6 weeks)",
+      "primary_activities": [
+        "Detailed DAF analysis and self-defense prep",
+        "Mock interviews with feedback",
+        "Current affairs and opinion-building practice",
+        "Hobby, optional, and home-state deep dives"
+      ],
+      "key_tools_needed": [
+        "DAF question bank",
+        "Mock interview panels",
+        "Current affairs opinion notes"
+      ],
+      "success_metrics": [
+        "Confident articulation on all DAF points",
+        "Multiple mock interviews completed",
+        "Balanced, composed responses"
+      ]
+    }
+  ],
+  "revision_cycles_recommended": 4,
+  "practice_type_priority": [
+    "Previous Year Questions (PYQs)",
+    "Answer writing practice (Mains)",
+    "Full-length timed mock tests (Prelims)",
+    "Ethics & essay case-study practice",
+    "Topic-wise MCQ question banks",
+    "CSAT timed practice"
+  ],
+  "formula_retention_critical": false,
+  "flashcard_anki_relevant": true,
+  "error_tracking_critical": true,
+  "mock_test_frequency": "Daily full-length mocks in final 60-75 days before Prelims; weekly sectional/full Mains mocks during Mains sprint; weekly CSAT practice year-round",
+  "final_sprint_days": 75,
+  "common_mistakes": [
+    "Starting answer writing too late (after syllabus completion)",
+    "Neglecting CSAT and failing the 33% qualifying threshold",
+    "Switching optional subject midway",
+    "Hoarding multiple sources instead of revising limited ones",
+    "Underpreparing Ethics (GS-IV) and Essay papers",
+    "Studying Prelims and Mains separately instead of integrated prep",
+    "Insufficient timed full-length mock practice before Prelims",
+    "Poor current-affairs integration with static topics"
+  ],
+  "top_scorer_habits": [
+    "Integrated Prelims-Mains study with Mains-first depth",
+    "Daily newspaper + monthly current affairs revision",
+    "Early and consistent answer writing",
+    "Limited sources, multiple revisions",
+    "Locking optional early and revising it thoroughly",
+    "Maintaining value-addition notes (quotes, data, reports)",
+    "Rigorous mock analysis and error logging",
+    "Building a personal Ethics framework with keywords and thinkers"
+  ],
+  "exam_specific_insights": [
+    "Prelims is screening-only (not in final rank) but eliminates ~98% of aspirants",
+    "Optional subject (500 marks) is often the rank differentiator",
+    "Answer writing skill matters as much as content knowledge in Mains",
+    "Ethics (GS-IV) rewards consistent keyword and case-study frameworks",
+    "Essay (250 marks) is high-ROI and frequently underrated",
+    "DAF drives the Interview - every entry must be defensible",
+    "Current-affairs-linked portions (Polity, Economy, IR, S&T, Environment) require annual refresh",
+    "CSAT difficulty has risen since 2023, making it a real elimination risk"
+  ]
+}

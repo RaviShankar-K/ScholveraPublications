@@ -1,0 +1,25 @@
+{
+  "exam_slug": "upsc_cse",
+  "exam_name": "UPSC CSE",
+  "platform": "pothi",
+  "pipeline_status": "COMPLETE",
+  "gate_failed_at": null,
+  "completed_agents": [
+    "ExamResearchAgent",
+    "ProfitabilityAgent",
+    "SyllabusAgent",
+    "PreparationStrategyAgent",
+    "LearningSystemDesignAgent",
+    "BookArchitectAgent",
+    "SectionWriterAgent",
+    "ManuscriptAssemblerAgent",
+    "ReviewAgent_iter1",
+    "ComplianceAgent",
+    "CoverBriefAgent",
+    "ListingAgent",
+    "FinalApprovalAgent"
+  ],
+  "failed_agents": [],
+  "current_iteration": 1,
+  "output_dir": "outputs/upsc_cse"
+}

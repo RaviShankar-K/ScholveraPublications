@@ -1,0 +1,586 @@
+{
+  "exam_slug": "upsc-cse",
+  "total_subjects": 13,
+  "total_marks": 2025,
+  "syllabus_note": "Core syllabus structurally stable since the 2013 reform. Current-affairs-linked portions (Polity, Economy, S&T, Environment, IR) change every cycle and require annual updates. Prelims (400 marks) is screening-only and not counted in final rank. Mains counted marks = 1750 (excluding 600 qualifying language papers) + 275 Interview = 2025 final-rank total. CSAT qualifying threshold (33%) and the optional subject list are occasionally subject to policy review.",
+  "subjects": [
+    {
+      "name": "General Studies Paper I (Prelims)",
+      "weightage_marks": 200,
+      "weightage_percent": null,
+      "difficulty": "High",
+      "question_count_estimate": 100,
+      "groups": [
+        {
+          "name": "History of India & Indian National Movement",
+          "subtopics": [
+            "Ancient India",
+            "Medieval India",
+            "Modern India",
+            "Freedom Struggle"
+          ]
+        },
+        {
+          "name": "Indian & World Geography",
+          "subtopics": [
+            "Physical geography",
+            "Indian geography",
+            "World geography",
+            "Economic geography"
+          ]
+        },
+        {
+          "name": "Indian Polity & Governance",
+          "subtopics": [
+            "Constitution",
+            "Political system",
+            "Panchayati Raj",
+            "Constitutional bodies"
+          ]
+        },
+        {
+          "name": "Economic & Social Development",
+          "subtopics": [
+            "Sustainable development",
+            "Poverty & inclusion",
+            "Demographics",
+            "Government schemes"
+          ]
+        },
+        {
+          "name": "Environment & Ecology",
+          "subtopics": [
+            "Biodiversity",
+            "Climate change",
+            "Conservation",
+            "Pollution"
+          ]
+        },
+        {
+          "name": "General Science",
+          "subtopics": [
+            "Physics",
+            "Chemistry",
+            "Biology",
+            "Science & technology developments"
+          ]
+        },
+        {
+          "name": "Current Affairs",
+          "subtopics": [
+            "National events",
+            "International events",
+            "Reports & indices",
+            "Summits"
+          ]
+        }
+      ],
+      "cross_subject_links": [
+        "Geography↔Environment",
+        "Economy↔Current Affairs",
+        "Polity↔Governance"
+      ],
+      "frequently_tested": [
+        "Environment & ecology",
+        "Polity fundamentals",
+        "Modern History freedom struggle",
+        "Government schemes",
+        "Current-affairs science & tech"
+      ],
+      "common_traps": [
+        "How-many-correct statement questions",
+        "Assertion-reason pairs",
+        "Similarly named schemes/committees",
+        "Article vs amendment confusion"
+      ]
+    },
+    {
+      "name": "CSAT Paper II (Prelims - Qualifying)",
+      "weightage_marks": 200,
+      "weightage_percent": null,
+      "difficulty": "Medium",
+      "question_count_estimate": 80,
+      "groups": [
+        {
+          "name": "Comprehension",
+          "subtopics": [
+            "Reading passages",
+            "Inference",
+            "English comprehension"
+          ]
+        },
+        {
+          "name": "Logical Reasoning & Analytical Ability",
+          "subtopics": [
+            "Syllogisms",
+            "Statements & conclusions",
+            "Seating arrangement",
+            "Coding-decoding"
+          ]
+        },
+        {
+          "name": "Quantitative Aptitude",
+          "subtopics": [
+            "Number system",
+            "Percentages & ratio",
+            "Time-speed-distance",
+            "Data interpretation"
+          ]
+        },
+        {
+          "name": "Basic Numeracy & Mental Ability",
+          "subtopics": [
+            "Class X arithmetic",
+            "Decision making",
+            "Problem solving"
+          ]
+        }
+      ],
+      "cross_subject_links": [],
+      "frequently_tested": [
+        "Comprehension",
+        "Data interpretation",
+        "Arithmetic word problems"
+      ],
+      "common_traps": [
+        "Underestimating CSAT",
+        "Tricky comprehension distractors",
+        "Time pressure on DI"
+      ]
+    },
+    {
+      "name": "Essay Paper (Mains)",
+      "weightage_marks": 250,
+      "weightage_percent": null,
+      "difficulty": "Medium",
+      "question_count_estimate": 2,
+      "groups": [
+        {
+          "name": "Essay Writing",
+          "subtopics": [
+            "Philosophical/abstract themes",
+            "Socio-economic & political themes",
+            "Science, technology & society themes"
+          ]
+        }
+      ],
+      "cross_subject_links": [
+        "GS I-IV",
+        "Current affairs"
+      ],
+      "frequently_tested": [
+        "Multidimensional abstract topics",
+        "Ethics-linked prompts"
+      ],
+      "common_traps": [
+        "Drifting off-topic",
+        "One-sided arguments",
+        "Weak structure"
+      ]
+    },
+    {
+      "name": "General Studies Paper I (Mains)",
+      "weightage_marks": 250,
+      "weightage_percent": null,
+      "difficulty": "High",
+      "question_count_estimate": 20,
+      "groups": [
+        {
+          "name": "Indian Heritage & Culture",
+          "subtopics": [
+            "Art forms",
+            "Architecture",
+            "Literature"
+          ]
+        },
+        {
+          "name": "Modern Indian History & National Movement",
+          "subtopics": [
+            "18th century onward",
+            "Freedom struggle",
+            "Post-independence consolidation"
+          ]
+        },
+        {
+          "name": "World History",
+          "subtopics": [
+            "Industrial Revolution",
+            "World wars",
+            "Decolonization",
+            "Political philosophies"
+          ]
+        },
+        {
+          "name": "Indian Society",
+          "subtopics": [
+            "Diversity",
+            "Role of women",
+            "Urbanization",
+            "Globalization effects",
+            "Communalism & secularism"
+          ]
+        },
+        {
+          "name": "Geography",
+          "subtopics": [
+            "World physical geography",
+            "Resource distribution",
+            "Geophysical phenomena",
+            "Location of industries"
+          ]
+        }
+      ],
+      "cross_subject_links": [
+        "Society↔Essay",
+        "Geography↔GS III Environment"
+      ],
+      "frequently_tested": [
+        "Indian culture",
+        "Post-independence integration",
+        "Women & globalization",
+        "Disaster geography"
+      ],
+      "common_traps": [
+        "Vague cultural answers",
+        "Ignoring maps/diagrams"
+      ]
+    },
+    {
+      "name": "General Studies Paper II (Mains)",
+      "weightage_marks": 250,
+      "weightage_percent": null,
+      "difficulty": "High",
+      "question_count_estimate": 20,
+      "groups": [
+        {
+          "name": "Constitution & Polity",
+          "subtopics": [
+            "Constitutional framework",
+            "Amendments",
+            "Basic structure",
+            "Centre-State relations"
+          ]
+        },
+        {
+          "name": "Governance & Public Sector",
+          "subtopics": [
+            "Government policies",
+            "Transparency & accountability",
+            "E-governance",
+            "Role of civil services & NGOs"
+          ]
+        },
+        {
+          "name": "Social Justice",
+          "subtopics": [
+            "Welfare schemes",
+            "Vulnerable sections",
+            "Health & education",
+            "Poverty & hunger"
+          ]
+        },
+        {
+          "name": "International Relations",
+          "subtopics": [
+            "India & neighbourhood",
+            "Bilateral/regional groupings",
+            "International institutions",
+            "Diaspora"
+          ]
+        }
+      ],
+      "cross_subject_links": [
+        "Polity↔Essay",
+        "IR↔Current affairs",
+        "Governance↔GS III economy"
+      ],
+      "frequently_tested": [
+        "Constitution linked to judgments",
+        "IR with neighbours",
+        "Governance reforms"
+      ],
+      "common_traps": [
+        "Static IR answers",
+        "Confusing scheme details"
+      ]
+    },
+    {
+      "name": "General Studies Paper III (Mains)",
+      "weightage_marks": 250,
+      "weightage_percent": null,
+      "difficulty": "High",
+      "question_count_estimate": 20,
+      "groups": [
+        {
+          "name": "Indian Economy",
+          "subtopics": [
+            "Planning",
+            "Growth & employment",
+            "Inclusive growth",
+            "Budgeting & government finances"
+          ]
+        },
+        {
+          "name": "Agriculture",
+          "subtopics": [
+            "Cropping & irrigation",
+            "MSP & PDS",
+            "Food security",
+            "Food processing"
+          ]
+        },
+        {
+          "name": "Science & Technology",
+          "subtopics": [
+            "Developments & applications",
+            "IT & space",
+            "Biotech & nanotech",
+            "IPR"
+          ]
+        },
+        {
+          "name": "Environment & Disaster Management",
+          "subtopics": [
+            "Conservation",
+            "Pollution & EIA",
+            "Disaster types",
+            "Disaster management"
+          ]
+        },
+        {
+          "name": "Internal Security",
+          "subtopics": [
+            "Development & extremism",
+            "External actors",
+            "Cyber security",
+            "Border management"
+          ]
+        }
+      ],
+      "cross_subject_links": [
+        "Economy↔GS II governance",
+        "Environment↔GS I geography"
+      ],
+      "frequently_tested": [
+        "Budget & growth",
+        "Agriculture reforms",
+        "Cyber & internal security",
+        "Environment governance"
+      ],
+      "common_traps": [
+        "Outdated economic data",
+        "Superficial S&T answers"
+      ]
+    },
+    {
+      "name": "General Studies Paper IV - Ethics, Integrity & Aptitude",
+      "weightage_marks": 250,
+      "weightage_percent": null,
+      "difficulty": "High",
+      "question_count_estimate": null,
+      "groups": [
+        {
+          "name": "Ethics & Human Interface",
+          "subtopics": [
+            "Essence & determinants of ethics",
+            "Human values",
+            "Role of family/society/institutions"
+          ]
+        },
+        {
+          "name": "Attitude & Aptitude",
+          "subtopics": [
+            "Attitude structure & influence",
+            "Foundational values",
+            "Integrity & impartiality",
+            "Empathy & objectivity"
+          ]
+        },
+        {
+          "name": "Emotional Intelligence",
+          "subtopics": [
+            "Concepts",
+            "Application in governance"
+          ]
+        },
+        {
+          "name": "Thinkers & Moral Philosophy",
+          "subtopics": [
+            "Indian moral thinkers",
+            "World moral thinkers"
+          ]
+        },
+        {
+          "name": "Public/Civil Service Values & Probity",
+          "subtopics": [
+            "Accountability",
+            "RTI & codes of conduct",
+            "Corporate governance",
+            "Citizen charters"
+          ]
+        },
+        {
+          "name": "Case Studies",
+          "subtopics": [
+            "Applied ethical dilemmas",
+            "Stakeholder analysis",
+            "Administrative decision making"
+          ]
+        }
+      ],
+      "cross_subject_links": [
+        "Ethics↔Essay",
+        "Probity↔GS II governance"
+      ],
+      "frequently_tested": [
+        "Case studies",
+        "Foundational values",
+        "Probity in governance"
+      ],
+      "common_traps": [
+        "Generic definitions without application",
+        "Ignoring stakeholder analysis"
+      ]
+    },
+    {
+      "name": "English Language Paper (Qualifying)",
+      "weightage_marks": 300,
+      "weightage_percent": null,
+      "difficulty": "Low",
+      "question_count_estimate": null,
+      "groups": [
+        {
+          "name": "English (Qualifying)",
+          "subtopics": [
+            "Comprehension",
+            "Précis",
+            "Usage & vocabulary",
+            "Short essay"
+          ]
+        }
+      ],
+      "cross_subject_links": [],
+      "frequently_tested": [
+        "Comprehension",
+        "Précis writing"
+      ],
+      "common_traps": [
+        "Underpreparation despite qualifying nature",
+        "Failing to clear 25% cutoff"
+      ]
+    },
+    {
+      "name": "Indian Language Paper (Qualifying)",
+      "weightage_marks": 300,
+      "weightage_percent": null,
+      "difficulty": "Medium",
+      "question_count_estimate": null,
+      "groups": [
+        {
+          "name": "Indian Language (Eighth Schedule)",
+          "subtopics": [
+            "Comprehension",
+            "Précis",
+            "Translation",
+            "Grammar"
+          ]
+        }
+      ],
+      "cross_subject_links": [],
+      "frequently_tested": [
+        "Translation",
+        "Grammar accuracy"
+      ],
+      "common_traps": [
+        "Neglecting regional grammar",
+        "Translation errors"
+      ]
+    },
+    {
+      "name": "Optional Subject Paper I",
+      "weightage_marks": 250,
+      "weightage_percent": null,
+      "difficulty": "High",
+      "question_count_estimate": null,
+      "groups": [
+        {
+          "name": "Candidate-Chosen Discipline (Part 1)",
+          "subtopics": [
+            "Discipline-specific core concepts",
+            "Theoretical foundations",
+            "Applied analysis"
+          ]
+        }
+      ],
+      "cross_subject_links": [
+        "May overlap with GS papers depending on subject"
+      ],
+      "frequently_tested": [
+        "Discipline-specific high-yield themes"
+      ],
+      "common_traps": [
+        "Poor optional choice strategy",
+        "Inadequate depth"
+      ]
+    },
+    {
+      "name": "Optional Subject Paper II",
+      "weightage_marks": 250,
+      "weightage_percent": null,
+      "difficulty": "High",
+      "question_count_estimate": null,
+      "groups": [
+        {
+          "name": "Candidate-Chosen Discipline (Part 2)",
+          "subtopics": [
+            "Advanced/contemporary topics",
+            "Case applications",
+            "Current developments in discipline"
+          ]
+        }
+      ],
+      "cross_subject_links": [
+        "May overlap with GS papers depending on subject"
+      ],
+      "frequently_tested": [
+        "Contemporary discipline developments"
+      ],
+      "common_traps": [
+        "Static answers ignoring current linkages"
+      ]
+    },
+    {
+      "name": "Personality Test (Interview)",
+      "weightage_marks": 275,
+      "weightage_percent": null,
+      "difficulty": "Medium",
+      "question_count_estimate": null,
+      "groups": [
+        {
+          "name": "Personality Assessment",
+          "subtopics": [
+            "DAF-based questioning",
+            "Current affairs discussion",
+            "Situational & ethical judgment",
+            "Mental alertness & leadership"
+          ]
+        }
+      ],
+      "cross_subject_links": [
+        "Current affairs",
+        "Optional subject",
+        "Ethics"
+      ],
+      "frequently_tested": [
+        "Home state/district issues",
+        "Optional subject basics",
+        "National debates"
+      ],
+      "common_traps": [
+        "Bluffing unknown answers",
+        "Lack of balanced opinion",
+        "Inconsistency with DAF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+# Profitability thresholds and formulas.
+# IMPORTANT: Amazon KDP and Pothi royalty/print cost rules change without notice.
+# Always verify against the live platform pricing calculator before publishing.
+# These values are ESTIMATES for pipeline decision-making only.
+
+india_pothi:
+  currency: INR
+  min_profit_per_copy: 150
+  min_margin_percent: 30
+  default_selling_price: 599
+  selling_price_range:
+    min: 299
+    max: 999
+  print_cost_estimate:
+    # Pothi BW print cost estimate (verify on Pothi calculator)
+    # Formula: base_cost + (page_count * per_page_rate)
+    bw_base_cost: 60
+    bw_per_page_rate: 0.85
+    color_base_cost: 100
+    color_per_page_rate: 3.50
+    note: "Estimate only. Use Pothi.com print cost calculator for actual costs."
+  distribution_fee:
+    # Pothi distribution charge estimate
+    pothi_store_percent: 20
+    distributor_percent: 35
+    note: "Estimate only. Verify on Pothi.com royalty calculator."
+  royalty_formula:
+    description: "author_royalty = selling_price - print_cost - distribution_fee"
+    note: "Pothi pays royalty to author after deducting print cost and their margin."
+  viable_page_ranges:
+    min_pages: 100
+    max_pages: 300
+    sweet_spot: 200
+
+global_kdp:
+  currency: USD
+  min_profit_per_copy: 5.00
+  min_margin_percent: 30
+  default_selling_price: 24.99
+  selling_price_range:
+    min: 14.99
+    max: 49.99
+  print_cost_estimate:
+    # KDP BW paperback US estimate
+    # Formula: fixed_cost + (page_count * per_page_rate)
+    us_bw_fixed: 0.85
+    us_bw_per_page: 0.012
+    us_color_fixed: 0.85
+    us_color_per_page: 0.07
+    uk_bw_fixed: 0.70
+    uk_bw_per_page: 0.010
+    note: "Estimate only. Use KDP pricing calculator for actual costs."
+  royalty:
+    standard_rate: 0.60
+    expanded_rate: 0.60
+    non_expanded_rate: 0.35
+    note: "60% royalty on list price minus print cost. 35% for some markets. Verify on KDP."
+  royalty_formula:
+    description: "royalty = list_price * 0.60 - print_cost"
+    note: "Applies when list price meets minimum thresholds. Verify on KDP calculator."
+  viable_page_ranges:
+    min_pages: 100
+    max_pages: 400
+    sweet_spot: 200
+
+audience_spending_power:
+  # Used by profitability agent to assess realistic price points
+  india_students:
+    typical_book_budget_inr: 300_800
+    willingness_for_premium_workbook_inr: 500_800
+  india_professionals:
+    typical_book_budget_inr: 500_1500
+    willingness_for_premium_workbook_inr: 800_1500
+  us_students:
+    typical_book_budget_usd: 20_60
+    willingness_for_premium_workbook_usd: 25_50
+  us_professionals:
+    typical_book_budget_usd: 30_80
+    willingness_for_premium_workbook_usd: 30_60
+  global_professionals:
+    typical_book_budget_usd: 30_100
+    willingness_for_premium_workbook_usd: 25_60

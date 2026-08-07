@@ -1,0 +1,11 @@
+{
+  "exam_slug": "cfa_level_i",
+  "exam_name": "CFA Level I",
+  "platform": "amazon_kdp",
+  "pipeline_status": "GATE_FAILED",
+  "gate_failed_at": "ExamResearchAgent",
+  "completed_agents": [],
+  "failed_agents": [],
+  "current_iteration": 1,
+  "output_dir": "outputs/cfa_level_i"
+}

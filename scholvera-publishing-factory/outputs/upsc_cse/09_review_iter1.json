@@ -1,0 +1,55 @@
+{
+  "exam_slug": "upsc-cse",
+  "iteration": 1,
+  "scores": {
+    "student_value": 84,
+    "workbook_utility": 78,
+    "commercial_appeal": 83,
+    "content_completeness": 82,
+    "usability": 80,
+    "design_consistency": 86,
+    "publishability": 91,
+    "differentiation": 88
+  },
+  "overall_score": 83,
+  "gate_decision": "FAIL",
+  "gate_reason": "workbook_utility (78) is below the required 85. Publishability (91) and commercial_appeal (83) pass, but the actual fill-in worksheets are not visible in the provided excerpt, so the core utility of the workbook cannot be verified. Gate requires all three thresholds.",
+  "strengths": [
+    "Publication-grade, legally robust copyright and disclaimer suite (no-affiliation, no-results, trademark) that will clear platform review",
+    "Exam-specific failure-mode framing in Section 0 anchors real UPSC pain points",
+    "Clean, accurate, consistent Table of Contents with logical page mapping",
+    "Authentic differentiators (One-Source Tracker, signed Optional Commitment, CSAT 33% gauge, separate Essay/GS-IV logs)",
+    "Consistent premium voice and strong Scholvera brand alignment in visible pages"
+  ],
+  "weaknesses": [
+    "No actual worksheet/table content visible in the excerpt — core deliverable unverified",
+    "Section 0 opens with prose that risks reading as motivational filler before the system begins",
+    "No visible Interview/DAF or Personality Test tracking for a full-journey CSE workbook",
+    "'18-month' daily-log promise may exceed the pages allocated in Section 4 (pp.49-65)"
+  ],
+  "feedback_for_book_architect": [
+    "Confirm Section 5 flagship Answer Writing Log (~12 pages) is sufficient for a flagship; expand or confirm multiple entries per page",
+    "Explicitly decide and document Interview/DAF scope in the blueprint",
+    "Verify Section 4 Daily/Weekly Log page count supports the '18-month' promise without relying on prohibited photocopying"
+  ],
+  "feedback_for_section_writer": [
+    "Provide fully-labeled worksheet tables for Sections 2, 4, 5, 8 with clear column headers and per-page instructions",
+    "Define a scoring scale for each of the 7 answer-writing dimensions and include a worked example on the first log page",
+    "Trim Section 0 prose so every page after page 3 is actionable rather than narrative"
+  ],
+  "feedback_for_manuscript_assembler": [
+    "Provide the full manuscript or representative interior worksheet pages from each section for the next review",
+    "Confirm rendered page numbers match the TOC after final layout"
+  ],
+  "critical_issues": [
+    "Worksheet/table content unverifiable from the provided excerpt — blocks workbook_utility confirmation",
+    "Daily-log page-budget plausibility versus the 18-month promise"
+  ],
+  "priority_fixes": [
+    "Surface actual fill-in worksheet pages for all sections (especially Sections 4 and 5) for utility verification",
+    "Resolve daily-log page budget versus the 18-month promise",
+    "Add a defined scale and worked example to the flagship answer-writing rubric",
+    "Confirm and state Interview/DAF scope in Section 0",
+    "Trim Section 0 narrative to front-load actionable steps"
+  ]
+}
