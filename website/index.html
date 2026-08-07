@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scholvera — Instruments for the Long Ascent</title>
+<meta name="description" content="Structured, data-driven exam preparation workbooks for GATE and IIT JEE. Track the syllabus, analyse every mistake, and turn practice into rank.">
+<meta name="theme-color" content="#04060c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scholvera Publications">
+<meta property="og:title" content="Scholvera — Instruments for the Long Ascent">
+<meta property="og:description" content="Ten exam-preparation workbooks across GATE and IIT JEE. Syllabus tracking, PYQ analysis, error logging, mock analytics.">
+<meta property="og:image" content="assets/covers/SKU43054.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Scholvera — Instruments for the Long Ascent">
+<meta name="twitter:description" content="Structured, data-driven exam preparation workbooks for GATE and IIT JEE.">
+<meta name="twitter:image" content="assets/covers/SKU43054.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2304060c'/%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23f5a623' stroke-width='1.6'/%3E%3Cellipse cx='16' cy='16' rx='14' ry='5' fill='none' stroke='%23f5a623' stroke-width='1.4' opacity='.6'/%3E%3Ccircle cx='16' cy='16' r='3.4' fill='%23f5a623'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#catalogue">Skip to catalogue</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+<div class="reticle" id="reticle" aria-hidden="true"><span class="reticle-dot"></span><span class="reticle-ring"></span></div>
+
+<!-- ═══════════════ LOADER ═══════════════ -->
+<div class="boot" id="boot" aria-hidden="true">
+  <div class="boot-inner">
+    <div class="boot-mark">SCHOLVERA</div>
+    <div class="boot-bar"><i></i></div>
+    <div class="boot-status" id="bootStatus">calibrating instruments</div>
+  </div>
+</div>
+
+<!-- ═══════════════ NAV ═══════════════ -->
+<header class="nav" id="nav">
+  <a class="nav-brand" href="#top">
+    <svg class="nav-glyph" viewBox="0 0 32 32" aria-hidden="true">
+      <circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="1"/>
+      <ellipse cx="16" cy="16" rx="14" ry="5.5" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/>
+      <circle cx="16" cy="16" r="3.4" fill="currentColor"/>
+    </svg>
+    <span>Scholvera</span>
+  </a>
+  <nav class="nav-links">
+    <a href="#systems">Systems</a>
+    <a href="#catalogue">Catalogue</a>
+    <a href="#author">Author</a>
+    <a href="#horizon">Horizon</a>
+  </nav>
+  <a class="nav-cta" href="https://store.pothi.com/search/?q=Ravi+Karanam" target="_blank" rel="noopener">
+    Store <span class="nav-cta-arrow">↗</span>
+  </a>
+</header>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<section class="hero" id="top">
+  <canvas class="nebula" id="nebula" aria-hidden="true"></canvas>
+  <canvas class="orbits" id="orbits" aria-hidden="true"></canvas>
+  <div class="hero-vignette" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="tick"></span>
+      <span>Scholvera Publications · Est. 2026</span>
+    </div>
+
+    <h1 class="hero-title">
+      <span class="line"><span class="w">Instruments</span></span>
+      <span class="line"><span class="w">for the</span> <em class="w">long</em></span>
+      <span class="line"><em class="w">ascent</em><span class="period">.</span></span>
+    </h1>
+
+    <p class="hero-sub">
+      Preparation is not a matter of effort. It is a matter of instrumentation —
+      of knowing precisely where you stand, what is slipping, and what the next
+      ninety days must contain.
+    </p>
+
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#catalogue">
+        <span>Enter the catalogue</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+      </a>
+      <a class="btn btn-ghost" href="#systems">Three systems</a>
+    </div>
+
+    <dl class="hero-stats">
+      <div><dt>Volumes in print</dt><dd data-count="10">10</dd></div>
+      <div><dt>Pages engineered</dt><dd data-count="1158">1158</dd></div>
+      <div><dt>Examinations</dt><dd data-count="5">5</dd></div>
+    </dl>
+  </div>
+
+  <div class="hero-scroll" aria-hidden="true">
+    <span>Scroll</span>
+    <i></i>
+  </div>
+</section>
+
+<!-- ═══════════════ MANIFESTO ═══════════════ -->
+<section class="manifesto" id="manifesto">
+  <div class="wrap">
+    <p class="manifesto-lead reveal-lines">
+      Most aspirants solve questions at random, check the answer, and move on —
+      then repeat the same mistake six weeks later, because nothing was ever
+      <em>recorded</em>. The syllabus is vast, the memory is short, and effort
+      without measurement is just motion.
+    </p>
+    <p class="manifesto-body reveal">
+      Every Scholvera workbook is a measuring instrument. It gives the aspirant a
+      surface on which to record what happened — which topic, which error, which
+      formula slipped — so that the next cycle is corrective rather than merely
+      repetitive.
+    </p>
+    <div class="manifesto-mark reveal">
+      <span>Plan better.</span><span>Revise smarter.</span><span>Analyze deeper.</span><span>Perform stronger.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ SYSTEMS ═══════════════ -->
+<section class="systems rim" id="systems">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">01</span>
+      <h2 class="sec-title">Three systems,<br>one arc of preparation</h2>
+      <p class="sec-lede">
+        The workbooks are not variations on a theme. Each occupies a distinct
+        phase of the attempt, and together they span the whole trajectory —
+        from the first pass through the syllabus to the last mock before the hall.
+      </p>
+    </div>
+    <div class="system-grid" id="systemGrid"></div>
+  </div>
+</section>
+
+<!-- ═══════════════ CATALOGUE ═══════════════ -->
+<section class="catalogue rim" id="catalogue">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">02</span>
+      <h2 class="sec-title">The catalogue</h2>
+      <p class="sec-lede">
+        Ten volumes in print across five examinations. Every title is a physical
+        8&Prime;&times;11&Prime; workbook, printed on demand and shipped across India.
+      </p>
+    </div>
+
+    <div class="filters" id="filters" role="tablist" aria-label="Filter catalogue by examination"></div>
+    <div class="book-grid" id="bookGrid"></div>
+  </div>
+</section>
+
+<!-- ═══════════════ AUTHOR ═══════════════ -->
+<section class="author rim" id="author">
+  <div class="wrap author-wrap">
+    <div class="author-visual reveal" aria-hidden="true">
+      <div class="author-orb"><span class="orb-core"></span><span class="orb-ring r1"></span><span class="orb-ring r2"></span><span class="orb-ring r3"></span></div>
+    </div>
+    <div class="author-text">
+      <span class="sec-num reveal">03</span>
+      <h2 class="sec-title reveal">Written by someone<br>who sat the exam</h2>
+      <p class="author-bio reveal" id="authorBio"></p>
+      <div class="author-credentials reveal">
+        <div><span class="cred-k">GATE 2017</span><span class="cred-v">All-India topper</span></div>
+        <div><span class="cred-k">IIT Bombay</span><span class="cred-v">M.Tech graduate</span></div>
+        <div><span class="cred-k">Scholvera</span><span class="cred-v">Founder &amp; author</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ HORIZON ═══════════════ -->
+<section class="horizon rim" id="horizon">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">04</span>
+      <h2 class="sec-title">On the horizon</h2>
+      <p class="sec-lede">
+        The method generalises. Any examination with a fixed syllabus, a bank of
+        past questions and a rank at the end can be instrumented the same way.
+      </p>
+    </div>
+    <ol class="horizon-list" id="horizonList"></ol>
+  </div>
+</section>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="foot-mark">Scholvera</div>
+        <p class="foot-tag">Instruments for the long ascent.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Catalogue</h4>
+          <a href="#catalogue">GATE CS</a><a href="#catalogue">GATE EC</a>
+          <a href="#catalogue">GATE EE</a><a href="#catalogue">GATE DA</a><a href="#catalogue">IIT JEE</a>
+        </div>
+        <div class="foot-col">
+          <h4>Where to buy</h4>
+          <a href="https://store.pothi.com/search/?q=Ravi+Karanam" target="_blank" rel="noopener">Pothi <span class="live">live</span></a>
+          <span class="soon">Flipkart <span class="pending">soon</span></span>
+          <span class="soon">Amazon.in <span class="pending">soon</span></span>
+        </div>
+        <div class="foot-col">
+          <h4>Contact</h4>
+          <a href="mailto:scholvera.books@gmail.com">scholvera.books@gmail.com</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bar">
+      <span>© 2026 Scholvera Publications</span>
+      <span class="foot-coord" id="footCoord">—</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════ BOOK DETAIL ═══════════════ -->
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="sheetTitle">
+  <div class="sheet-scrim" data-close></div>
+  <article class="sheet-panel">
+    <button class="sheet-close" data-close aria-label="Close">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+    </button>
+    <div class="sheet-body" id="sheetBody"></div>
+  </article>
+</div>
+
+<script src="data.js"></script>
+<script src="nebula.js"></script>
+<script src="orbits.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
