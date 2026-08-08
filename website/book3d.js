@@ -18,9 +18,9 @@
   function depthFor(pages, h) {
     // ~0.09mm per leaf; mapped into a readable range for the render
     const mm = Math.max(4, (pages / 2) * 0.11 + 2.2);
-    // 2.2× exaggeration: true scale is too subtle to read at these sizes, but
+    // 2.8× exaggeration: true scale is too subtle to read at these sizes, but
     // the ordering and relative gaps stay faithful to the real extents.
-    return Math.max(10, Math.min(40, (mm / 279) * h * 2.2));
+    return Math.max(11, Math.min(46, (mm / 279) * h * 2.8));
   }
 
   /**
@@ -28,7 +28,7 @@
    * @returns {{setAngle:(y:number,x:number)=>void, el:HTMLElement}}
    */
   function build(host, book, opts) {
-    const o = Object.assign({ height: 320, cover: '', title: '', series: 'error' }, opts || {});
+    const o = Object.assign({ height: 320, cover: '', title: '', series: 'error', exam: '' }, opts || {});
     const h = o.height;
     const w = Math.round(h * RATIO);
     const d = Math.round(depthFor(book ? book.pages : 120, h));
@@ -42,11 +42,12 @@
     host.classList.add('is-built');
 
     // A thin volume's spine cannot carry type at a legible size — below this
-    // depth the spine is left as a clean colour band rather than 3px mush.
-    const SPINE_TEXT_MIN_DEPTH = 17;
+    // depth it keeps the exam tab and accent bands but drops the title.
+    const SPINE_TEXT_MIN_DEPTH = 16;
     const spineText = d >= SPINE_TEXT_MIN_DEPTH
       ? (o.title || '').replace(/\s*(System|The Complete Workbook.*)$/i, '').trim()
       : '';
+    const examTab = d >= 13 ? (o.exam || '') : '';
 
     host.innerHTML = `
       <div class="b3">
@@ -55,10 +56,15 @@
           <span class="b3-gloss"></span>
         </div>
         <div class="b3f b3-back"></div>
-        <div class="b3f b3-spine">${spineText ? `<span class="b3-spine-t">${spineText}</span>` : ''}</div>
+        <div class="b3f b3-spine">
+          ${examTab ? `<span class="b3-tab">${examTab}</span>` : ''}
+          ${spineText ? `<span class="b3-spine-t">${spineText}</span>` : ''}
+          <span class="b3-accent"></span>
+        </div>
         <div class="b3f b3-edge"></div>
         <div class="b3f b3-top"></div>
         <div class="b3f b3-bottom"></div>
+        <div class="b3f b3-reflect"><img src="${o.cover}" alt="" loading="lazy" width="654" height="900"></div>
       </div>
       <div class="b3-shadow"></div>
     `;

@@ -197,23 +197,38 @@ button{ font:inherit; color:inherit; }
 .b3-front{ transform:translate(-50%,-50%) translateZ(calc(var(--bd) / 2));
   box-shadow:inset 0 0 0 1px #ffffff1f; background:var(--panel); }
 .b3-front img{ width:100%; height:100%; object-fit:cover; }
-.b3-gloss{ position:absolute; inset:0;
-  background:linear-gradient(108deg,#ffffff00 34%,#ffffff33 48%,#ffffff00 60%),
-             linear-gradient(90deg,#0000006b 0%,transparent 8%);
-  pointer-events:none; }
+/* studio lighting: hinge shadow at the spine edge, a soft sheen across the
+   board, and a slight falloff to the fore-edge — as in a product render */
+.b3-gloss{ position:absolute; inset:0; pointer-events:none;
+  background:
+    linear-gradient(90deg,#000000a6 0%,#00000042 2.5%,transparent 9%),
+    linear-gradient(104deg,#ffffff00 30%,#ffffff2e 46%,#ffffff00 58%),
+    linear-gradient(90deg,transparent 72%,#00000038 100%); }
 .b3-back{ transform:translate(-50%,-50%) rotateY(180deg) translateZ(calc(var(--bd) / 2));
   background:linear-gradient(160deg,var(--panel-2),var(--panel));
   box-shadow:inset 0 0 0 1px #ffffff14; }
-/* left wall — the printed spine */
+/* left wall — a printed spine, not a colour band: dark board stock with the
+   title running foot-to-head, an exam tab at the head, and a series accent */
 .b3-spine{ width:var(--bd); height:var(--bh);
   transform:translate(-50%,-50%) rotateY(-90deg) translateZ(calc(var(--bw) / 2));
-  background:linear-gradient(180deg,var(--ink-a),var(--ink-b));
-  display:grid; place-items:center; overflow:hidden;
-  box-shadow:inset -3px 0 8px #00000052, inset 3px 0 8px #ffffff2b; }
+  background:
+    linear-gradient(90deg,#00000073 0%,transparent 26%,transparent 74%,#00000059 100%),
+    linear-gradient(180deg,#1b1b24,#101018 46%,#16161f);
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  gap:calc(var(--bd) * .22); padding-block:calc(var(--bd) * .34); overflow:hidden;
+  box-shadow:inset -2px 0 7px #00000066, inset 2px 0 6px #ffffff1a; }
+.b3-tab{ flex:none; writing-mode:vertical-rl; transform:rotate(180deg);
+  font-family:var(--ff-display); font-weight:700; font-size:calc(var(--bd) * .3);
+  letter-spacing:.04em; color:#f6b53a; line-height:1;
+  padding:calc(var(--bd) * .16) calc(var(--bd) * .06);
+  border:1px solid #f6b53a80; border-radius:2px; white-space:nowrap; }
 .b3-spine-t{ writing-mode:vertical-rl; transform:rotate(180deg);
-  font-family:var(--ff-display); font-weight:600; font-size:calc(var(--bd) * .34);
-  max-height:90%; overflow:hidden; white-space:nowrap; color:#0b0818;
-  letter-spacing:.01em; text-overflow:ellipsis; }
+  font-family:var(--ff-display); font-weight:600; font-size:calc(var(--bd) * .27);
+  min-height:0; overflow:hidden; white-space:nowrap; color:#f2f0f7;
+  letter-spacing:.02em; text-overflow:ellipsis; text-shadow:0 1px 2px #0009; }
+/* the series key, kept so the shelf legend still reads */
+.b3-accent{ flex:none; width:56%; height:calc(var(--bd) * .16); border-radius:1px;
+  background:linear-gradient(90deg,var(--ink-a),var(--ink-b)); }
 /* right wall — the fore-edge page block */
 .b3-edge{ width:var(--bd); height:var(--bh);
   transform:translate(-50%,-50%) rotateY(90deg) translateZ(calc(var(--bw) / 2));
@@ -223,8 +238,21 @@ button{ font:inherit; color:inherit; }
   background:repeating-linear-gradient(180deg,#f3efe6 0 1px,#d0c9bb 1px 2px); }
 .b3-top{ transform:translate(-50%,-50%) rotateX(90deg) translateZ(calc(var(--bh) / 2)); }
 .b3-bottom{ transform:translate(-50%,-50%) rotateX(-90deg) translateZ(calc(var(--bh) / 2)); }
-.b3-shadow{ position:absolute; left:6%; right:-2%; bottom:-6%; height:26px; border-radius:50%;
-  background:radial-gradient(ellipse,#000000a6,transparent 70%); filter:blur(13px);
+/* Mirrored cover sitting on the floor. It lives inside the preserve-3d block,
+   so it inherits the book's rotation and stays correctly foreshortened. */
+.b3-reflect{ width:var(--bw); height:var(--bh); pointer-events:none;
+  transform:translate(-50%,-50%) translateZ(calc(var(--bd) / 2))
+            translateY(var(--bh)) scaleY(-1);
+  opacity:.24; overflow:hidden; border-radius:2px 4px 4px 2px;
+  /* scaleY(-1) puts the element's LOCAL bottom against the book's base, so the
+     gradient runs opaque-at-bottom to keep the reflection short and attached */
+  -webkit-mask-image:linear-gradient(to top,#000 0%,#0000 42%);
+  mask-image:linear-gradient(to top,#000 0%,#0000 42%); }
+.b3-reflect img{ width:100%; height:100%; object-fit:cover; filter:blur(1.3px) saturate(.72); }
+@media (prefers-reduced-motion:reduce){ .b3-reflect{ opacity:.16 } }
+
+.b3-shadow{ position:absolute; left:2%; right:-6%; bottom:-5%; height:30px; border-radius:50%;
+  background:radial-gradient(ellipse,#000000bf,transparent 72%); filter:blur(15px);
   transform:translateZ(-40px); pointer-events:none; }
 
 /* ── ticker ─────────────────────────────────────────────── */

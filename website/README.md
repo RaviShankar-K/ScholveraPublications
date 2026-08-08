@@ -12,12 +12,20 @@ or as print, this one renders it as *product*.
 
 ## Techniques
 
-- **Real CSS 3D books** (`book3d.js`) — not mockup images. Each volume is six
-  faces in a `preserve-3d` space: printed cover, gradient spine, fore-edge page
-  block, head and tail. **Spine depth is derived from the actual page count**,
-  so the 205pp IIT JEE volume is visibly thicker than the 62pp sprint workbook,
-  and the ordering on the shelf is faithful to the real extents. Below a
-  legible depth the spine drops its type and stays a clean colour band.
+- **Real CSS 3D books** (`book3d.js`) — not mockup images. Each volume is built
+  from faces in a `preserve-3d` space: printed cover, spine, fore-edge page
+  block, head and tail, plus a mirrored floor reflection that inherits the
+  book's rotation so it stays correctly foreshortened. **Spine depth is derived
+  from the actual page count**, so the 205pp IIT JEE volume is visibly thicker
+  than the 62pp sprint workbook, and the ordering on the shelf is faithful to
+  the real extents.
+- **Printed spines**, modelled on the publisher's own product renders: dark
+  board stock with a cylindrical shading gradient, an amber exam tab at the
+  head, the title running foot-to-head, and a series accent bar. Type is
+  dropped below the depth at which it would be legible — thin volumes keep the
+  tab and accent alone rather than rendering 3px mush.
+- **Studio lighting** — a hinge shadow at the spine edge, a sheen across the
+  board, and falloff toward the fore-edge.
 - **Scroll-driven shelf** — the catalogue is pinned and travels horizontally as
   you scroll, with the section's own height computed from the track's overflow
   so the mapping stays 1:1 however many volumes exist. Below 900px (or with

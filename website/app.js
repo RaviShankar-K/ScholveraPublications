@@ -49,7 +49,8 @@
     const flagship = S.books.find(b => b.exam === 'iit-jee') || S.books[0];
     const h = Math.min(400, Math.max(250, window.innerHeight * 0.42));
     const api = window.Book3D.build(heroBook, flagship, {
-      height: h, cover: cover(flagship), title: flagship.title, series: flagship.series
+      height: h, cover: cover(flagship), title: flagship.title, series: flagship.series,
+      exam: (examOf(flagship.exam) || {}).name
     });
 
     if (!reduced && fine) {
@@ -157,7 +158,8 @@
     $$('.book3d[data-book]', track).forEach((host) => {
       const b = S.books[+host.dataset.book];
       window.Book3D.build(host, b, {
-        height: bh, cover: cover(b), title: b.title, series: b.series
+        height: bh, cover: cover(b), title: b.title, series: b.series,
+        exam: (examOf(b.exam) || {}).name
       });
     });
 
@@ -266,7 +268,8 @@
       </div>`;
     if (window.Book3D) {
       window.Book3D.build($('#mdBook'), b, {
-        height: 260, cover: cover(b), title: b.title, series: b.series
+        height: 260, cover: cover(b), title: b.title, series: b.series,
+        exam: (examOf(b.exam) || {}).name
       });
     }
     lastFocus = document.activeElement;
