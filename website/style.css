@@ -185,8 +185,14 @@ button{ font:inherit; color:inherit; }
 @media (max-width:999px){ .hero-stage{ min-height:420px } }
 
 /* ── the 3D book object ─────────────────────────────────── */
+/* No `transform-style: preserve-3d` here, deliberately. With it, the book
+   joins its ANCESTOR's 3D context — on the shelf that is a track thousands of
+   pixels wide, whose vanishing point sits at its centre, so volumes near the
+   ends get viewed from an extreme oblique angle and shear badly. Flattening
+   here instead means each book's own `perspective` governs its faces, with the
+   vanishing point centred on that book. */
 .book3d{ position:relative; width:var(--bw); height:var(--bh);
-  transform-style:preserve-3d; perspective:1400px; }
+  perspective:1400px; }
 .book3d .b3{ position:relative; width:100%; height:100%; transform-style:preserve-3d;
   transition:transform .55s var(--ease); will-change:transform; }
 /* Every face is centred on the block's origin, then rotated out to its wall.
@@ -361,9 +367,10 @@ section{ position:relative; }
 .sh-line i{ display:block; height:100%; width:0;
   background:linear-gradient(90deg,var(--violet),var(--cyan),var(--lime)); }
 .sh-txt{ font-size:.72rem; color:var(--txt-mute); }
-/* flex-start so every volume's base lands on the same line as the shelf floor */
+/* flex-start so every volume's base lands on the same line as the shelf floor.
+   No perspective here — each .book3d carries its own (see the note there). */
 .shelf-track{ display:flex; align-items:flex-start; gap:clamp(1.6rem,3vw,3rem);
-  padding-inline:var(--gut); will-change:transform; perspective:1600px; }
+  padding-inline:var(--gut); will-change:transform; }
 
 /* rail fallback — no scroll hijack on small screens or with reduced motion */
 .shelf.is-rail{ height:auto !important; padding-block:clamp(3.5rem,8vw,5rem); }
